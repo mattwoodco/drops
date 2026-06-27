@@ -1,7 +1,6 @@
 import { Metadata } from 'next';
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
-import Logo from './components/Logo';
 import Pagination from './components/Pagination';
 import SearchInput from './components/SearchInput';
 
@@ -97,9 +96,6 @@ export default async function Home(props: any) {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      <div className="flex justify-between items-center mb-6">
-        <Logo />
-      </div>
       <SearchInput />
       {paginatedBookmarks.length === 0 ? (
         <p>No drops found.</p>
